@@ -2,11 +2,11 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext'; // Import the Auth Context hook
+// REMOVED: import { useAuth } from '../context/AuthContext';
 import './Header.css'; // Assume a separate CSS file for styling
 
 const Header = () => {
-    const { isAuthenticated, logout } = useAuth();
+    // REMOVED: const { isAuthenticated, logout } = useAuth();
 
     // Event category list items
     const categories = ['Live shows', 'Streams', 'Movies', 'Plays', 'Events', 'Sports', 'Activities'];
@@ -26,12 +26,13 @@ const Header = () => {
                     <i className="fas fa-chevron-down location-icon"></i>
                 </div>
 
-                {/* Authentication/User Links */}
+                {/* Authentication/User Links - Only keeping 'Favorites' as a public link for now */}
                 <div className="auth-links">
                     <Link to="/favorites" className="nav-link">
                         <i className="far fa-heart"></i> Favorites
                     </Link>
                     
+                    {/* REMOVED: Logic to show Login/Logout */}
                     
                 </div>
             </div>
